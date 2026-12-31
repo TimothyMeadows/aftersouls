@@ -50,27 +50,42 @@ choices.forEach((button, index) => {
   });
 });
 
-const screenDialog = document.querySelector('#screen');
-const video = screenDialog.querySelector('video');
-for (const link of document.querySelectorAll("[data-watch]")) {
-  if (!screenDialog.showModal) continue;
+const trailer = document.querySelector('#trailer');
+const video = document.querySelector('#screen video');
+for (const link of document.querySelectorAll('[data-watch]')) {
+  const dialog = document.getElementById(link.dataset.watch);
+  if (!dialog?.showModal) continue;
   link.setAttribute('aria-haspopup', 'dialog');
   link.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    screenDialog.showModal();
+    if (dialog === trailer) {
+      const player = document.createElement('iframe');
+      player.title = 'Aftersouls — Coming in 2027';
+      player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      player.allowFullscreen = true;
+      player.referrerPolicy = 'strict-origin-when-cross-origin';
+      const id = new URL(link.href).searchParams.get('v');
+      player.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1';
+      trailer.prepend(player);
+      trailer.showModal();
+      return;
+    }
+    dialog.showModal();
     video.src = link.href;
     video.play().catch(() => { /* The native controls remain available. */ });
   });
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const box = dialog.getBoundingClientRect();
+    if (event.clientX < box.left || event.clientX > box.right ||
+        event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+  });
 }
-screenDialog.addEventListener('close', () => {
+trailer.addEventListener('close', () => trailer.querySelector('iframe')?.remove());
+trailer.querySelector('a').addEventListener('click', () => trailer.close());
+document.querySelector('#screen').addEventListener('close', () => {
   video.pause();
   video.removeAttribute('src');
   video.load();
-});
-screenDialog.addEventListener('click', event => {
-  if (event.target !== screenDialog) return;
-  const box = screenDialog.getBoundingClientRect();
-  if (event.clientX < box.left || event.clientX > box.right ||
-      event.clientY < box.top || event.clientY > box.bottom) screenDialog.close();
 });

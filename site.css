@@ -104,8 +104,12 @@ dialog::backdrop{background:#030303e6;backdrop-filter:blur(6px)}
 .close{position:absolute;z-index:2;top:13px;right:13px}
 .close::before,.close::after{content:"";position:absolute;width:19px;height:1px;background:currentColor;transform:rotate(45deg)}
 .close::after{transform:rotate(-45deg)}
-#screen{width:min(90vw,145vh,1440px)}
-#screen video{width:100%;aspect-ratio:16/9;background:#060504}
+#screen,#trailer{width:min(90vw,145vh,1440px)}
+#screen video,#trailer iframe{display:block;border:0;width:100%;aspect-ratio:16/9;background:#060504}
+#trailer{width:min(92vw,calc(160svh - 105px),1440px)}
+#trailer form{display:flex;align-items:center;justify-content:space-between;padding:6px 10px 6px 20px;font:1rem var(--small);color:var(--gold)}
+#trailer a:hover{text-decoration:underline}
+#trailer .close{position:relative;inset:auto}
 #description{font:15px/1.35 var(--small);padding:12px 20px;text-align:center}
 @media(min-aspect-ratio:2/1) and (min-width:1250px){
   .hero{min-height:660px;height:clamp(680px,100svh,1100px)}
