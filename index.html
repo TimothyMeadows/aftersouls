@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aftersouls — Coming in 2027</title>
+  <meta name="description" content="A competitive online trading card game set in Whitegate, where the dead still serve the living. Meet five Champions, explore their cards and watch a duel. Coming in 2027.">
+  <meta name="theme-color" content="#100e0b">
+  <link rel="canonical" href="https://timothymeadows.github.io/aftersouls/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://timothymeadows.github.io/aftersouls/">
+  <meta property="og:title" content="Aftersouls — Coming in 2027">
+  <meta property="og:description" content="Build your deck, arm your Champion and duel for the fate of Whitegate in a dark fantasy online trading card game.">
+  <meta property="og:image" content="https://timothymeadows.github.io/aftersouls/assets/aftersouls.jpg">
+  <meta property="og:image:alt" content="Senn, the winged Dawnseeker, above the ruins of Whitegate. Aftersouls, coming in 2027.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/vi-crest.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/chapel.webp" as="image">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#game">Skip to the game</a>
+  <header>
+    <a href="#home" class="brand" aria-label="Aftersouls home"><img width="58" height="46" src="assets/brand-winged-raven.svg" alt="">Aftersouls</a>
+    <nav aria-label="Main">
+      <a href="#game">The game</a>
+      <a href="#champions">Champions</a>
+      <a href="#cards">Card gallery</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="title">
+      <div class="scene"></div>
+      <div class="halo"></div>
+      <img class="senn" src="assets/orders/dawnseeker.webp" alt="Senn, an avian swordsman in gold, spreads his wings in the ruined chapel." fetchpriority="high" width="1122" height="1402">
+      <div class="motes" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="flourish" aria-hidden="true"><img src="assets/brand-winged-raven.svg" alt="" width="121" height="99"></div>
+        <h1 id="title">Aftersouls</h1>
+        <p class="date">Coming in 2027</p>
+        <p class="lead">A dark fantasy trading card game.<br><span>Build a deck and duel online for the fate of Whitegate.</span></p>
+        <a class="watch" data-watch href="assets/duels.mp4">
+          <svg aria-hidden="true" width="15" height="17" viewBox="0 0 15 17"><path fill="currentColor" d="M1 1v15l13-7.5Z"/></svg>Watch gameplay
+        </a>
+      </div>
+      <a href="#game" class="discover" aria-label="Scroll to the game"><span>Discover</span><svg width="48" height="20" viewBox="0 0 48 20" fill="none" stroke="currentColor" aria-hidden="true"><path d="m2 2 22 14L46 2M16 4l8 5 8-5"/><path fill="currentColor" d="m24 0 2.5 3L24 6l-2.5-3Z"/></svg></a>
+    </section>
+
+    <section class="game" id="game" aria-labelledby="game-title">
+      <div class="wrap split">
+        <div class="copy">
+          <p class="eyebrow">The game</p>
+          <h2 id="game-title">The dead still<br>serve Whitegate.</h2>
+          <p>They turn the wheels, raise the bridges and draw the water. Now the ropes are finding living hands. Five Champions march on the Bell to decide who must work tomorrow.</p>
+          <p>Choose an order and build a 30-card deck. Equip weapons, set hidden charms and cast spells in turn-based duels against other players. Weather can strip away a field’s effects. Time a strike for nightfall to turn the dark to your advantage.</p>
+        </div>
+        <a href="assets/duels.mp4" class="film" data-watch aria-label="Watch the gameplay reel">
+          <img src="assets/duel.jpg" loading="lazy" alt="A hammer strike during a lightning storm on the duel board." width="1280" height="720">
+          <span class="play"><svg width="26" height="30" viewBox="0 0 15 17" aria-hidden="true"><path d="M2 1v15l13-7.5Z" fill="currentColor"/></svg></span>
+          <span class="film-label">Alpha gameplay</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="champions" class="orders" aria-labelledby="orders-title">
+      <div class="land"></div>
+      <div class="wrap">
+        <div class="order-copy">
+          <p class="eyebrow">The Champions</p>
+          <h2 id="orders-title">Choose your order</h2>
+          <p class="intro">Shape your Champion’s face, clothing and gear. Each order has its own way of fighting.</p>
+          <div class="choices" role="group" aria-label="Choose an order">
+            <button type="button" aria-label="Dawnseeker" title="Dawnseeker" aria-pressed="false" data-order="dawnseeker"><img src="assets/orders/dawnseeker.svg" alt=""></button>
+            <button type="button" aria-label="Rootbinder" title="Rootbinder" aria-pressed="false" data-order="rootbinder"><img src="assets/orders/rootbinder.svg" alt=""></button>
+            <button type="button" aria-label="Cindersmith" title="Cindersmith" aria-pressed="false" data-order="cindersmith"><img src="assets/orders/cindersmith.svg" alt=""></button>
+            <button type="button" aria-label="Abysscaller" title="Abysscaller" aria-pressed="false" data-order="abysscaller"><img src="assets/orders/abysscaller.svg" alt=""></button>
+            <button type="button" aria-label="Starseer" title="Starseer" aria-pressed="true" data-order="starseer"><img src="assets/orders/starseer.svg" alt=""></button>
+          </div>
+          <div class="identity" aria-live="polite" aria-atomic="true">
+            <p class="lineage">Starseer · Human</p>
+            <h3>Lisbet Vale</h3>
+            <p class="power">Study the top two cards of your deck. Keep one on top and send the other to the bottom.</p>
+          </div>
+        </div>
+        <div class="figure">
+          <img src="assets/orders/starseer.webp" width="1122" height="1402" loading="lazy" alt="Lisbet Vale, the Starseer">
+        </div>
+      </div>
+    </section>
+    <section class="collection" id="cards" aria-labelledby="cards-title">
+      <div class="wrap">
+        <p class="eyebrow">Card gallery</p>
+        <h2 id="cards-title">A hand from Whitegate</h2>
+        <p>Explore five cards from the 160-card set. Select one to read its effect and story.</p>
+        <div class="cards">
+          <a class="card" href="assets/cards/prison.jpg"><img loading="lazy" src="assets/cards/prison.jpg" alt="" width="540" height="810"><span>Prison with Open Wings</span></a>
+          <a class="card" href="assets/cards/winter.jpg"><img loading="lazy" src="assets/cards/winter.jpg" alt="" width="540" height="810"><span>A Year Apiece</span></a>
+          <a class="card" href="assets/cards/maul.jpg"><img loading="lazy" src="assets/cards/maul.jpg" alt="" width="540" height="810"><span>Foundry Maul</span></a>
+          <a class="card" href="assets/cards/voice.jpg"><img loading="lazy" src="assets/cards/voice.jpg" alt="" width="540" height="810"><span>Voice of the First Note</span></a>
+          <a class="card" href="assets/cards/sky.jpg"><img loading="lazy" src="assets/cards/sky.jpg" alt="" width="540" height="810"><span>An Old Place in the Sky</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="brand" href="#home" aria-label="Aftersouls home"><img src="assets/brand-winged-raven.svg" alt="" width="58" height="46">Aftersouls</a>
+    <span>Coming in 2027</span>
+    <a class="top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+  <dialog id="screen" aria-label="Gameplay highlights">
+    <form method="dialog"><button class="close" aria-label="Close gameplay" autofocus></button></form>
+    <video controls muted playsinline preload="none" aria-label="Silent gameplay highlights" aria-describedby="description"></video>
+    <p id="description">Alpha gameplay · Silent footage of online duels, weapon strikes and spells in changing weather.</p>
+  </dialog>
+  <dialog id="reader" aria-labelledby="card-title">
+    <form method="dialog"><button class="close" aria-label="Close card" autofocus></button></form>
+    <div class="reading">
+      <img width="540" height="810" alt="">
+      <div class="details">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="eyebrow"></p><h3 id="card-title"></h3>
+          <p class="numbers"></p><p class="effect"></p><blockquote></blockquote>
+        </div>
+        <div class="paging"><button type="button" aria-label="Previous card">←</button><span></span><button type="button" aria-label="Next card">→</button></div>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
