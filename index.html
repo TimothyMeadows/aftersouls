@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Aftersouls — Coming in 2027</title>
-  <meta name="description" content="A competitive online trading card game set in Whitegate, where the dead still serve the living. Meet five Champions, explore their cards and watch a duel. Coming in 2027.">
+  <meta name="description" content="A competitive online trading card game set in Whitegate, where the dead still serve the living. Meet five Champions, learn the rules and watch a duel. Coming in 2027.">
   <meta name="theme-color" content="#100e0b">
   <link rel="canonical" href="https://timothymeadows.github.io/aftersouls/">
   <meta property="og:type" content="website">
@@ -19,8 +19,8 @@
   <link rel="icon" href="assets/vi-crest.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/marcellus-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/chapel.webp" as="image">
-  <link rel="stylesheet" href="site.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=2">
+  <script src="site.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip" href="#game">Skip to the game</a>
@@ -29,7 +29,7 @@
     <nav aria-label="Main">
       <a href="#game">The game</a>
       <a href="#champions">Champions</a>
-      <a href="#cards">Card gallery</a>
+      <a href="rulebook.html">Rulebook</a>
     </nav>
   </header>
   <main>
@@ -91,18 +91,12 @@
         </div>
       </div>
     </section>
-    <section class="collection" id="cards" aria-labelledby="cards-title">
+    <section class="guide" aria-labelledby="rules-title">
       <div class="wrap">
-        <p class="eyebrow">Card gallery</p>
-        <h2 id="cards-title">A hand from Whitegate</h2>
-        <p>Explore five cards from the 160-card set. Select one to read its effect and story.</p>
-        <div class="cards">
-          <a class="card" href="assets/cards/prison.jpg"><img loading="lazy" src="assets/cards/prison.jpg" alt="" width="540" height="810"><span>Prison with Open Wings</span></a>
-          <a class="card" href="assets/cards/winter.jpg"><img loading="lazy" src="assets/cards/winter.jpg" alt="" width="540" height="810"><span>A Year Apiece</span></a>
-          <a class="card" href="assets/cards/maul.jpg"><img loading="lazy" src="assets/cards/maul.jpg" alt="" width="540" height="810"><span>Foundry Maul</span></a>
-          <a class="card" href="assets/cards/voice.jpg"><img loading="lazy" src="assets/cards/voice.jpg" alt="" width="540" height="810"><span>Voice of the First Note</span></a>
-          <a class="card" href="assets/cards/sky.jpg"><img loading="lazy" src="assets/cards/sky.jpg" alt="" width="540" height="810"><span>An Old Place in the Sky</span></a>
-        </div>
+        <p class="eyebrow">The rulebook</p>
+        <h2 id="rules-title">Your first duel</h2>
+        <p>Learn when to spend your Reserve, how to break a Frontline and why a change of weather can cost you your allies.</p>
+        <a class="watch" href="rulebook.html">Read the rulebook <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
@@ -115,19 +109,6 @@
     <form method="dialog"><button class="close" aria-label="Close gameplay" autofocus></button></form>
     <video controls muted playsinline preload="none" aria-label="Silent gameplay highlights" aria-describedby="description"></video>
     <p id="description">Alpha gameplay · Silent footage of online duels, weapon strikes and spells in changing weather.</p>
-  </dialog>
-  <dialog id="reader" aria-labelledby="card-title">
-    <form method="dialog"><button class="close" aria-label="Close card" autofocus></button></form>
-    <div class="reading">
-      <img width="540" height="810" alt="">
-      <div class="details">
-        <div aria-live="polite" aria-atomic="true">
-          <p class="eyebrow"></p><h3 id="card-title"></h3>
-          <p class="numbers"></p><p class="effect"></p><blockquote></blockquote>
-        </div>
-        <div class="paging"><button type="button" aria-label="Previous card">←</button><span></span><button type="button" aria-label="Next card">→</button></div>
-      </div>
-    </div>
   </dialog>
 </body>
 </html>

@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aftersouls Rulebook — The Mercy of Whitegate</title>
+  <meta name="description" content="Learn to play Aftersouls. Build a deck, choose a Champion power, resolve attacks and master fields, weather and world quests in Whitegate. Includes a printable quick reference.">
+  <meta name="theme-color" content="#100e0b">
+  <link rel="canonical" href="https://timothymeadows.github.io/aftersouls/rulebook.html">
+  <meta property="og:title" content="Aftersouls — The Rulebook">
+  <meta property="og:description" content="From your first mulligan to the last point of health. Read the rules of a Whitegate duel.">
+  <meta property="og:image" content="https://timothymeadows.github.io/aftersouls/assets/aftersouls.jpg">
+  <link rel="icon" href="assets/vi-crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css?v=2">
+  <link rel="stylesheet" href="rulebook.css">
+  <script src="rulebook.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#first-duel">Skip to the rules</a>
+  <header>
+    <a href="./" class="brand" aria-label="Aftersouls home"><img width="58" height="46" src="assets/brand-winged-raven.svg" alt="">Aftersouls</a>
+    <nav aria-label="Main">
+      <a href="./#game">The game</a>
+      <a href="./#champions">Champions</a>
+      <a href="rulebook.html" aria-current="page">Rulebook</a>
+    </nav>
+  </header>
+  <main>
+    <div class="cover">
+      <p class="date">The Mercy of Whitegate</p>
+      <h1><span>Aftersouls </span>Rulebook</h1>
+      <p>Alpha edition · Whitegate 0.3.2</p>
+      <p>Rules and values may change before release. Follow the prompts and text in your version of the game.</p>
+    </div>
+    <div class="volume">
+      <aside id="contents" aria-label="Rulebook navigation">
+        <div class="tools" hidden>
+          <label for="query">Search the rules</label>
+          <input type="search" id="query" placeholder="Find a rule…" autocomplete="off">
+          <button type="button" aria-controls="chapters" aria-expanded="false">Contents</button>
+        </div>
+        <div role="status" class="count"></div>
+        <ul id="results" hidden></ul>
+        <div id="chapters">
+          <h2>Contents</h2>
+          <ol>
+            <li><a href="#first-duel">Your first duel</a></li>
+            <li><a href="#decks">Building a deck</a></li>
+            <li><a href="#opening">Opening hands</a></li>
+            <li><a href="#turn">Taking a turn</a></li>
+            <li><a href="#xp">XP, Reserve &amp; draws</a></li>
+            <li><a href="#powers">Champion powers</a></li>
+            <li><a href="#equipment">Equipment &amp; charms</a></li>
+            <li><a href="#combat">Attacks &amp; retaliation</a></li>
+            <li><a href="#damage">Damage &amp; death</a></li>
+            <li><a href="#fields">Fields &amp; creatures</a></li>
+            <li><a href="#day">Daylight &amp; weather</a></li>
+            <li><a href="#valor">Earning Valor</a></li>
+            <li><a href="#quests">World quests</a></li>
+            <li><a href="#end">Ending the duel</a></li>
+            <li><a href="#reference">Quick reference</a></li>
+          </ol>
+          <button hidden type="button" id="print">Print / Save PDF</button>
+        </div>
+      </aside>
+      <article aria-label="Rules of a Whitegate duel">
+      <section id="first-duel" aria-labelledby="h-first-duel">
+        <p class="eyebrow">Chapter 01</p>
+        <h2 id="h-first-duel">Your first duel</h2>
+        <p>Two Champions meet at Whitegate. Each begins with <strong>30 health</strong>. Bring your rival to zero health to win. If both Champions fall in the same defeat check, the active player wins. Your Champion can fight directly with a weapon, even if you never summon a creature.</p>
+        <h3>From deck to duel</h3>
+        <ol>
+          <li>Choose a 30-card deck. Pick one of your order’s three powers for this duel, then decide which of your three opening cards to keep.</li>
+          <li>Take turns. Each turn brings a pip toward a higher level, a fresh supply of XP and a draw. Spend XP to play cards or use your power.</li>
+          <li>Attack with ready weapons and creatures. A visible enemy with <a href="#combat">Frontline</a> stands between you and the opposing Champion.</li>
+          <li>Earn <a href="#valor">Valor</a> in combat. Spend it to claim a quest. Take the field to welcome Spirits, but remember that your rival can then summon Monsters.</li>
+          <li>Choose End turn when you’re done. Unspent XP won’t carry forward. If your deck is empty, it can cost you health.</li>
+        </ol>
+        <h3>Reading the arena</h3>
+        <p>Your Champion is at the bottom, your opponent across the arena. Read each health bar above its Champion. Check equipment and resources beside them. Each player has a row for up to four creatures. The shared field between the rows tells you who controls it.</p>
+        <p>Your hand is private. Your rival can see your hand and deck counts, equipped weapons, armor, lasting relics, number of hidden charms and quest progress. Inspect a target before committing. The history records what actually resolved.</p>
+        <div class="example">
+          <h3>Your first decision</h3>
+          <p>You start with 1 XP. A 2 XP weapon is in hand. Spend a Reserve charge to equip it now and an ordinary weapon will be ready on your second turn. Keep the charge and you can afford that weapon next turn anyway, but you’ll usually wait until turn three to swing.</p>
+        </div>
+      </section>
+
+      <section id="decks" aria-labelledby="h-decks">
+        <p class="eyebrow">Chapter 02</p>
+        <h2 id="h-decks">Building a deck</h2>
+        <p>Choose a Champion order and a starting land, then fill exactly <strong>30 slots</strong>. You can start from a template or assemble a custom deck. Your Champion’s appearance and starting land are cosmetic. You must draw and play equipment to gain its effects.</p>
+        <h3>Legal decks</h3>
+        <ul>
+          <li>Use collectible cards from your own order and the colorless <strong>Unaligned</strong> pool. You can mix these freely. Cards exclusive to other orders are unavailable.</li>
+          <li>Include at most two copies of any card. A Legendary allows just one copy of that particular card. Different Legendaries may share a deck.</li>
+          <li>Include at most <strong>three ally cards in total</strong>. Count every copy of every NPC, Spirit and Monster together. Zero allies is legal.</li>
+          <li>Your power, summoned tokens, transformed forms and starting land occupy no deck slots. Playable field cards do count toward 30.</li>
+        </ul>
+        <h3>What each card does</h3>
+        <dl>
+          <dt>Weapon</dt><dd>Equips your Champion for repeat attacks while durability lasts.</dd>
+          <dt>Armor</dt><dd>Reduces incoming hits and wears down as it protects you.</dd>
+          <dt>Relic or charm</dt><dd>Provides a visible lasting effect or a hidden one-use response.</dd>
+          <dt>Spell</dt><dd>Resolves its instructions once. Any lasting changes follow the effect’s own duration.</dd>
+          <dt>Creature</dt><dd>Joins your row. NPCs can always serve. Spirits require ownership and Monsters require invasion.</dd>
+          <dt>Field</dt><dd>Changes the shared biome and who owns it. A field can also have a one-time effect when played.</dd>
+        </dl>
+        <div class="example">
+          <h3>A legal distribution</h3>
+          <p>Seven weapons, three armor cards, five relics or charms, ten spells, three fields and two allies make 30. Check copies separately. Two NPCs and a Spirit would use your entire ally allowance. Adding a Monster as well would invalidate the deck.</p>
+        </div>
+      </section>
+
+      <section id="opening" aria-labelledby="h-opening">
+        <p class="eyebrow">Chapter 03</p>
+        <h2 id="h-opening">Opening hands</h2>
+        <p>The game shuffles both decks and randomly assigns the first turn. Both Champions begin at full health on neutral ground. Neither player controls a biome.</p>
+        <h3>Choose a power in secret</h3>
+        <p>Choose one of your three <a href="#powers">Champion powers</a>. Your opponent learns your choice only when both players have locked in. That choice lasts the whole duel. Each power costs 2 XP and can be used once on each of your turns.</p>
+        <h3>Mulligan your opening hand</h3>
+        <p>Both players draw three cards. A mulligan lets you replace a card before play starts. Your starting position determines your replacement allowance and the number of Reserve charges available for the whole duel.</p>
+        <table>
+          <thead><tr><th>Position</th><th>Cards dealt</th><th>Replacements</th><th>Reserve</th></tr></thead>
+          <tbody>
+            <tr><th>First</th><td>3</td><td>Up to 3</td><td>1 charge</td></tr>
+            <tr><th>Second</th><td>3</td><td>Up to 4</td><td>3 charges</td></tr>
+          </tbody>
+        </table>
+        <ol>
+          <li>Choose a card to replace. It leaves your hand and the first eligible card in your deck takes its place.</li>
+          <li>The replacement skips copies of the card you just rejected and cards rejected earlier in this mulligan. It can match a card you kept.</li>
+          <li>Inspect the replacement. You can replace it again if you still have an allowance. Each swap costs one replacement.</li>
+          <li>Choose Keep hand to lock early. Using your last replacement also locks you in. Rejected cards are shuffled back into your deck.</li>
+        </ol>
+        <div class="example">
+          <h3>Why four replacements?</h3>
+          <p>The second player can keep two useful cards and try four times to improve the third slot. Both players still finish with three cards. When both lock in, the first player draws one card at the start of their turn, bringing their hand to four. The other player waits for their own draw.</p>
+        </div>
+        <p>Practice and friendly duels have no countdown for setup, turns or Study choices.</p>
+      </section>
+
+      <section id="turn" aria-labelledby="h-turn">
+        <p class="eyebrow">Chapter 04</p>
+        <h2 id="h-turn">Taking a turn</h2>
+        <p>A <strong>turn</strong> belongs to one player. A <strong>round</strong> is a pair of turns, first player then second. Both players see the same time of day within a round. Your personal turn count advances only when you start a turn.</p>
+        <h3>Start of turn</h3>
+        <ol>
+          <li>The defending player’s first-hit relic becomes available again. If this is a new round, advance the light and resolve any weather change. Lost field roles can cause deaths here.</li>
+          <li>Gain one pip, then refill XP to your current level. Reset your per-turn allowances, including one shared weapon attack.</li>
+          <li>Ready your creatures and weapons in the order they entered play. Temporary concealment expires. A confined weapon stays unavailable. Resolve any pending Awakening.</li>
+          <li>Resolve start-of-turn relics in equip order, checking reactions after each. Draw one card.</li>
+        </ol>
+        <h3>Choose your actions</h3>
+        <p>Play an affordable card, attack with a ready source, use your power, spend Reserve, or claim or abandon a quest. Repeat in any legal order. You can attack, cast a spell and then attack with a different ready creature.</p>
+        <p>Select the source and any required target, row position or alternative effect. Check previews and confirm costs or replacements when asked. A choice requiring a target is unavailable without an eligible target. A damaged-weapon repair, for instance, needs a weapon below its original durability.</p>
+        <p>Finish resolving each action before the next. The other player’s charms and automatic effects can respond during your action. They don’t take a separate turn to do so. A private choice such as Study pauses ordinary play until resolved.</p>
+        <h3>Pass the turn</h3>
+        <p>Choose End turn even if actions remain. Poison and Burn can still deal damage. Temporary weapon effects expire, quests are checked and an empty deck can cost health. See <a href="#end">Ending the duel</a> for the exact order.</p>
+        <div class="example">
+          <h3>Sequence matters</h3>
+          <p>On turn four you have 4 XP, a ready weapon and no quest. Spend 2 XP to remove Frontline, then hit the exposed Champion for health damage. Spend 3 Valor from the hit to claim Pay the Road Keeper if offered. Only the remaining 2 XP can count toward it, if you spend them.</p>
+        </div>
+      </section>
+
+      <section id="xp" aria-labelledby="h-xp">
+        <p class="eyebrow">Chapter 05</p>
+        <h2 id="h-xp">XP, Reserve &amp; draws</h2>
+        <p><strong>Pips</strong> track long-term progress. <strong>Level</strong> sets the XP you receive each turn. <strong>XP</strong> pays for cards and powers. <strong>Valor</strong> is separate and buys access to world quests.</p>
+        <h3>Level thresholds</h3>
+        <p>Gain one pip at the start of each of your turns, including the first. A completed quest adds one more. Your maximum is 20 pips. Read the highest threshold you have reached.</p>
+        <table class="levels">
+          <tbody>
+            <tr><th>Level</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+            <tr><th>Pips needed</th><td>1</td><td>2</td><td>3</td><td>4</td><td>6</td><td>8</td><td>11</td><td>15</td><td>20</td></tr>
+            <tr><th>XP refill</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td></tr>
+          </tbody>
+        </table>
+        <p>Each refill replaces leftover XP. Spending XP leaves your level and pips intact. Crossing a threshold mid-turn raises your level immediately, but the extra XP arrives with your next refill.</p>
+        <h3>Reserve</h3>
+        <p>Spend one charge to gain 1 XP for this turn. You can do this once per turn while below 9 XP, even after spending some XP. You can exceed your current level this way. Charges last until spent and never replenish during a duel.</p>
+        <div class="example">
+          <h3>Crossing a threshold</h3>
+          <p>You begin with 5 pips after the start-of-turn gain. That gives you 4 XP. Spend 3 XP and complete a quest. Your sixth pip raises you to level 5 with 1 XP left. Reserve can bring that to 2 now. At the start of your next turn, pip seven still means a refill to 5 XP.</p>
+        </div>
+        <h3>Draw, discard and Study</h3>
+        <p>Draw from the top, one card at a time. Your hand holds nine. With eight in hand, drawing three adds one and loses the other two to overflow. The history reveals overflow cards. Choosing a card to discard as a cost keeps its identity private. Pay that cost before drawing.</p>
+        <p><strong>Study</strong> requires at least two cards in your deck. Privately inspect the top two, keep one on top and send the other to the bottom. Neither enters your hand yet. A draw from an empty deck simply stops. Check <a href="#end">empty-deck debt</a> before ending your turn.</p>
+      </section>
+
+      <section id="powers" aria-labelledby="h-powers">
+        <p class="eyebrow">Chapter 06</p>
+        <h2 id="h-powers">Champion powers</h2>
+        <p>Choose one power at setup. Each costs <strong>2 XP, once per turn</strong>. Using a power counts as spending XP. It neither plays a card nor casts a spell.</p>
+        <h3><img src="assets/orders/dawnseeker.svg" alt="">Dawnseeker · Senn</h3>
+        <p>Avian seekers use light, interrogation and confinement to control the duel.</p>
+        <ul>
+          <li><strong>Separate the Witnesses</strong> deals 2 damage to an enemy creature or 1 to the opposing Champion.</li>
+          <li><strong>Leading Question</strong> heals your Champion for 1 or gives a friendly creature Protected.</li>
+          <li><strong>Close the Court</strong> removes 1 durability from an enemy weapon and confines it if it survives. A weapon confined on its owner’s last turn is ineligible.</li>
+        </ul>
+        <h3><img src="assets/orders/rootbinder.svg" alt="">Rootbinder · Oren Rusk</h3>
+        <p>Elven Rootbinders draw strength from growth, death and renewal.</p>
+        <ul>
+          <li><strong>Bury the Point</strong> gives an ally +1 strength and +1 health, or an unconfined weapon +1 strength on its next strike this turn.</li>
+          <li><strong>The Third Beauty</strong> heals you for 1, or 2 if an ally died since the start of your previous turn.</li>
+          <li><strong>Windfall</strong> discards a card of your choice, then draws two.</li>
+        </ul>
+        <h3><img src="assets/orders/cindersmith.svg" alt="">Cindersmith · Brida Rusk</h3>
+        <p>Dwarven smiths temper weapons in fire and trade durability for force.</p>
+        <ul>
+          <li><strong>Strike the Name</strong> requires an unconfined weapon with at least 2 durability. Spend 1 durability for +3 strength on its next attack this turn. The weapon still needs to be ready to strike.</li>
+          <li><strong>Ash Temper</strong> repairs 1 durability on a damaged weapon. With no weapon equipped, deal 1 damage to the opposing Champion instead.</li>
+          <li><strong>Vorr’s Second Thought</strong> uses Overheat to ready a weapon for 1 durability, grants +2 strength to its next attack this turn and permits a second weapon attack.</li>
+        </ul>
+        <h3><img src="assets/orders/abysscaller.svg" alt="">Abysscaller · Ossan</h3>
+        <p>Merfolk heed the whispers of the deep and wager their own health for power.</p>
+        <ul>
+          <li><strong>Borrow a Depth</strong> pays 2 health to draw three. You must have at least 3 health before paying.</li>
+          <li><strong>Second Mouth</strong> deals 1 damage to an enemy and heals you for 1.</li>
+          <li><strong>The Fourth Knock</strong> gives an enemy creature Burn 2 or deals 1 damage to the opposing Champion.</li>
+        </ul>
+        <h3><img src="assets/orders/starseer.svg" alt="">Starseer · Lisbet Vale</h3>
+        <p>Human Starseers study the heavens, using gravity and foresight to shape their next move.</p>
+        <ul>
+          <li><strong>Local Down</strong> deals 2 damage to an enemy creature or 1 to the opposing Champion.</li>
+          <li><strong>Long Sight</strong> requires two cards left in your deck. If unarmed, heal for 1. Then Study.</li>
+          <li><strong>Keep the Remainder</strong> draws one card if you cast a spell this turn and have a card left to draw.</li>
+        </ul>
+      </section>
+
+      <section id="equipment" aria-labelledby="h-equipment">
+        <p class="eyebrow">Chapter 07</p>
+        <h2 id="h-equipment">Equipment &amp; charms</h2>
+        <p>Each Champion can equip <strong>two weapons, one armor piece and three accessories</strong>. Relics and charms share those three spaces. Equipping costs the card’s XP. Ordinary attacks cost no XP.</p>
+        <h3>Fill or replace</h3>
+        <p>Use an empty slot first. With both weapon slots full, choose which old weapon to lose. New armor replaces the old piece. Replacing equipment loses its remaining durability and bonuses. A new weapon follows its own readiness rules and shares any attack allowance left this turn.</p>
+        <p>A lasting <strong>relic</strong> is visible. You can’t equip two relics with the same effect, even under different names. At capacity, you may replace a visible relic with a new relic or charm. You can’t replace a hidden charm. Three charms lock all three spaces until one triggers.</p>
+        <h3>Lasting effects</h3>
+        <p>Start-of-turn relics act once each, oldest first, before the ordinary draw. A relic checking for an empty hand checks when it resolves. A relic empowering your oldest weapon uses the one equipped earliest among those still present. A guard relic instead waits for a covered hit on your opponent’s turn.</p>
+        <h3>Hidden charms</h3>
+        <p>Your opponent sees how many you have. Each charm reveals itself and leaves its slot before resolving. When several match, resolve the oldest matching one first and check again after each.</p>
+        <dl>
+          <dt>Before a direct attack</dt><dd>A retaliatory charm hits the incoming creature, or the attacking Champion if they used a weapon. If the attacker dies, the incoming blow stops.</dd>
+          <dt>After attack damage</dt><dd>Healing charms trigger if an attack actually costs your Champion health. This includes retaliation. Resolve before checking defeat, stopping at full health or when none remain.</dd>
+          <dt>When an ally dies</dt><dd>Draw charms resolve after that batch’s Afterlife effects. Watch the nine-card hand limit.</dd>
+        </dl>
+        <div class="example">
+          <h3>Two charms, one attacker</h3>
+          <p>A creature with 1 health attacks your Champion. The first charm kills it. Its death resolves, the attack ends and the second defensive charm stays hidden for another attack.</p>
+        </div>
+      </section>
+
+      <section id="combat" aria-labelledby="h-combat">
+        <p class="eyebrow">Chapter 08</p>
+        <h2 id="h-combat">Attacks &amp; retaliation</h2>
+        <p>Choose a ready creature or weapon and then a legal enemy. The first number on a creature is its strength, the second its health. On a weapon the second number is remaining durability. A 4/3 weapon hits for 4 before defenses and can normally swing three times.</p>
+        <h3>Who can strike?</h3>
+        <ul>
+          <li>Each ready creature can attack once on your turn. Your two weapons normally share <strong>one attack</strong>. Switching weapons doesn’t reset that limit. A weapon needs positive strength.</li>
+          <li>New creatures and weapons normally wait until your next turn. <strong>Blitz</strong> allows an immediate attack against a creature. <strong>Godblitz</strong> allows an immediate attack against any legal target.</li>
+          <li><strong>Frontline</strong> forces attacks onto a visible Frontline creature if one exists. Choose among multiple guards. Spells and powers follow their own targeting rules.</li>
+          <li>A <strong>Hidden</strong> creature can’t be singled out by the enemy or stand guard. It reveals itself when it attacks. Effects that hit a whole row can still reach it.</li>
+        </ul>
+        <h3>Resolve the exchange</h3>
+        <p><strong>Against a creature,</strong> both sides deal their current strength. Even a dying defender retaliates, regardless of readiness. When a weapon attacks, your Champion takes that return hit. When a creature attacks, it takes the hit itself. Retaliating doesn’t use up a future attack.</p>
+        <p><strong>Against a Champion,</strong> resolve defensive charms first. If the attack continues, apply the hit and any healing reactions. A Champion has no ordinary retaliation. Every completed weapon swing consumes its next-hit bonuses and 1 durability, even when damage is fully blocked.</p>
+        <h3>Managing a weapon</h3>
+        <p><strong>Confine</strong> shuts a weapon down through its owner’s next turn. The same weapon cannot be confined on consecutive owner turns. Repair restores durability up to the original value. At zero durability a weapon breaks.</p>
+        <p><strong>Overheat</strong> needs an unconfined weapon with at least 2 durability. Spend 1 to ready it and lift the shared limit to two attacks this turn. Repeating the effect never grants a third swing. A strength boost alone doesn’t ready a weapon.</p>
+        <div class="example">
+          <h3>Brida’s last swing</h3>
+          <p>A ready 4/3 weapon hits an unguarded, unarmored Champion for 4. Brida spends 2 XP on Vorr’s Second Thought. Durability goes from 2 to 1. Her next hit deals 6 and breaks the weapon. With no reactions, the pair dealt 10.</p>
+        </div>
+      </section>
+
+      <section id="damage" aria-labelledby="h-damage">
+        <p class="eyebrow">Chapter 09</p>
+        <h2 id="h-damage">Damage &amp; death</h2>
+        <h3>Hits against a Champion</h3>
+        <p>For a positive hit that armor covers, subtract armor and any available guard relic reduction together. Damage cannot fall below zero. A guard relic works on the first covered hit of each opposing turn, even if the hit is completely absorbed.</p>
+        <p>Armor loses durability equal to the damage left after reduction, with a minimum loss of 1 per covered hit. A piece that breaks still reduces that hit in full. Armor covers attacks, retaliation, ordinary spell hits and charm damage. Health payments, field-card damage to Champions, Poison and empty-deck debt bypass armor and guard.</p>
+        <div class="example">
+          <h3>Two hits against one breastplate</h3>
+          <p>Your armor reduces hits by 2 and has 3 durability. A hit of 2 costs no health and 1 durability. The next hit of 4 costs 2 health and the remaining 2 durability. A third hit faces no armor.</p>
+        </div>
+        <h3>Hits against a creature</h3>
+        <ol>
+          <li><strong>Ward</strong> cancels one positive non-attack hit, such as spell damage or a Burn tick. Attacks and retaliation leave Ward intact.</li>
+          <li>Subtract the creature’s armor from the remaining damage, down to zero.</li>
+          <li><strong>Protected</strong> cancels one hit of either kind if damage remains. An earlier defense that stopped all damage leaves Protected intact.</li>
+        </ol>
+        <p><strong>Burn</strong> stacks. At the end of the controller’s turn the creature takes one hit equal to its total Burn. A blocked tick leaves the Burn in place for next turn. Sacrifice and loss of a required field role kill directly, bypassing these defenses.</p>
+        <h3>Deaths and Afterlife</h3>
+        <p>Remove all creatures that died together from both rows. Resolve their <strong>Afterlife</strong> effects in order of entry, oldest first. Then resolve surviving allies’ death responses and draw charms. New reactions from further deaths go to the back of the queue. “Oldest” follows entry time regardless of row position.</p>
+        <p>When the reactions finish, award any Valor and check defeat. Healing can restore a Champion up to 30. A health payment must leave at least 1 health. Sacrificing an ally resolves its death effects before the benefit you paid for.</p>
+      </section>
+
+      <section id="fields" aria-labelledby="h-fields">
+        <p class="eyebrow">Chapter 10</p>
+        <h2 id="h-fields">Fields &amp; creatures</h2>
+        <p>Both halves of the arena share one biome. Your chosen starting scenery can differ from your rival’s. The duel begins <strong>neutral</strong>, with neither player holding the field.</p>
+        <h3>Take the field</h3>
+        <p>Once both players have finished their first turns, each can play one field card per own turn for 2 XP while weather permits. You become the <strong>Owner</strong>. Your rival becomes the <strong>Invader</strong>. A biome stays in effect until replaced or cleared.</p>
+        <p>You may seize the same biome from your rival or choose another. If you already own it, you cannot replay that biome, even through a different card. Pay any extra costs first. Change ownership, resolve all deaths from lost roles, then apply the field card’s additional effect if the duel continues.</p>
+        <table>
+          <thead><tr><th>Your role</th><th>Creatures you can summon and keep</th></tr></thead>
+          <tbody>
+            <tr><th>Neutral</th><td>NPCs only</td></tr>
+            <tr><th>Owner</th><td>NPCs and Spirits</td></tr>
+            <tr><th>Invader</th><td>NPCs and Monsters</td></tr>
+          </tbody>
+        </table>
+        <h3>Shared biome rules</h3>
+        <dl>
+          <dt>Poison</dt><dd>End your turn with three or more creatures and your Champion takes 1 damage before Burn resolves.</dd>
+          <dt>Flood</dt><dd>Each player’s first NPC card each turn costs 1 less XP, down to 1. An NPC played earlier that turn already used that first play.</dd>
+          <dt>Frost</dt><dd>Reduce a creature’s attack against a Champion by 1, down to zero. Weapon attacks, retaliation and attacks against creatures keep their full strength.</dd>
+        </dl>
+        <h3>Place an ally</h3>
+        <p>Your first creature takes the center. Place later creatures to the left, to the right or between existing allies. Each row holds four, including tokens. A full row cannot accept another creature. Position alone grants no attack bonus or protection.</p>
+        <div class="example">
+          <h3>Stealing Flood</h3>
+          <p>Your opponent owns Flood and has a Spirit. You have a Monster and an NPC. You play a Flood field. The biome stays Flood, but roles reverse. The Spirit and Monster die together. Role loss spares your NPC. Resolve Afterlife before the new field’s extra effect.</p>
+        </div>
+      </section>
+
+      <section id="day" aria-labelledby="h-day">
+        <p class="eyebrow">Chapter 11</p>
+        <h2 id="h-day">Daylight &amp; weather</h2>
+        <p>One day lasts four rounds, or eight individual turns. The first player begins each new period. The second player finishes it. Time advances even if both players pass without playing a card.</p>
+        <table>
+          <thead><tr><th>Period</th><th>Rounds</th><th>Weather checkpoint</th></tr></thead>
+          <tbody>
+            <tr><th>Morning</th><td>1, 5, 9…</td><td>One shared roll for the day.</td></tr>
+            <tr><th>Afternoon</th><td>2, 6, 10…</td><td>Any active weather continues.</td></tr>
+            <tr><th>Evening</th><td>3, 7, 11…</td><td>Weather clears before the first player acts.</td></tr>
+            <tr><th>Night</th><td>4, 8, 12…</td><td>No new roll until morning.</td></tr>
+          </tbody>
+        </table>
+        <h3>When the light matters</h3>
+        <p>Only effects that mention a time of day change with the light. Read the timing carefully.</p>
+        <ul>
+          <li><strong>Ongoing strength</strong> follows the current light, including during retaliation. A morning bonus disappears in the afternoon. It cannot accumulate across days.</li>
+          <li><strong>On summon or equip</strong> checks the moment of entry. Health or strength gained then stays when the light changes.</li>
+          <li><strong>On resolution</strong> checks the moment the effect happens. An evening Afterlife bonus depends on when the creature dies, even if summoned in the afternoon.</li>
+        </ul>
+        <h3>Weather takes the field</h3>
+        <p>Every morning, including the first, there is a <strong>1 in 12</strong> chance of weather. Light rain, light snow, high winds, a thunderstorm with heavy rain and a blizzard with heavy snow are equally likely. They have the same rules. On a clear morning the existing field remains.</p>
+        <p>Weather removes the biome and both roles immediately. Spirits and Monsters die together. Resolve those deaths before Awakening, relics and the turn draw. Field cards are locked through the afternoon. At evening the ground remains neutral until a player claims it again. The previous field never returns automatically.</p>
+        <div class="example">
+          <h3>A storm on the opening roll</h3>
+          <p>Normally the first player can claim a field in round two. A storm blocks that afternoon. Round three opens at evening, so the first player gets the earliest chance to claim the cleared ground.</p>
+        </div>
+      </section>
+
+      <section id="valor" aria-labelledby="h-valor">
+        <p class="eyebrow">Chapter 12</p>
+        <h2 id="h-valor">Earning Valor</h2>
+        <p>Valor pays for world quests. You start at zero. Each qualifying event on <strong>your own turn</strong> earns 1 Valor on your first turn, 2 on your second and 3 on every turn thereafter. Unspent Valor carries over.</p>
+        <h3>What earns Valor?</h3>
+        <ul>
+          <li><strong>Strike the Champion.</strong> Your creature or weapon attacks the enemy Champion and causes actual health loss. Even 1 damage qualifies. Healing from a charm afterward doesn’t undo the hit.</li>
+          <li><strong>Win a creature fight.</strong> Your attacking creature kills the defending creature and survives the exchange, including the resulting death effects.</li>
+          <li><strong>Kill with an effect.</strong> Your card or power deals immediate damage that kills an enemy creature. Count each enemy killed this way. A killing Afterlife strike from your side on your turn can also count.</li>
+        </ul>
+        <p>A fully blocked attack earns nothing. A spell hitting a Champion, a weapon killing a creature, a creature trade where both die, Burn ticks and deaths from lost field roles give no Valor on their own.</p>
+        <div class="example">
+          <h3>Two ways through Frontline</h3>
+          <p>On your third turn, a wounded guard blocks the enemy Champion. Spend your only weapon attack to kill the guard and gain no Valor. Instead, use a damage power to finish it for 3 Valor. If your ready weapon then hits the opposing Champion for health damage, gain 3 more.</p>
+        </div>
+        <h3>Claiming and abandoning</h3>
+        <p>Three different world quests appear after both players finish their opening turns. The offers are shared. At most one hard quest appears among the offers. Claiming costs 3 Valor and immediately removes that offer. Empty spaces refill at turn end, excluding active quests. Unclaimed offers stay.</p>
+        <p>Each player may hold one quest. On your turn you may <strong>claim or abandon once</strong>. Abandoning gives up all progress and returns no Valor. You must wait until your next turn to claim again. If you finish a quest claimed on an earlier turn, you can still use this turn’s claim.</p>
+        <p>Progress is public. Choose the timing carefully. Spending 3 Valor on a quest after a large spell means the spell’s XP is already gone and cannot help you complete it.</p>
+      </section>
+
+      <section id="quests" aria-labelledby="h-quests">
+        <p class="eyebrow">Chapter 13</p>
+        <h2 id="h-quests">World quests</h2>
+        <p>Only actions after claiming count. Count the XP actually paid for cards and powers, including spending XP gained from Reserve. A discount reduces that count. Only playing a card counts as a play. Summoned tokens, powers and attacks don’t add plays. Qualifying turns needn’t be consecutive.</p>
+        <h3>Standard quests</h3>
+        <dl>
+          <dt>Pay the Road Keeper</dt><dd>Spend 12 XP in total.</dd>
+          <dt>A Light in Every Window</dt><dd>On three turns, play at least one card and end with at least 1 unspent XP.</dd>
+          <dt>Walk the Five Roads</dt><dd>Play at least six cards across at least three different turns.</dd>
+          <dt>Hold the Gold Line</dt><dd>Spend at least 3 XP on each of four turns.</dd>
+          <dt>Two Hands at the Pumps</dt><dd>Play at least two cards on each of three turns.</dd>
+        </dl>
+        <h3>Hard quests</h3>
+        <dl>
+          <dt>Ring the Drowned Bell</dt><dd>Spend 24 XP. Count at most 5 per turn. Take Flood as Owner on completion unless weather is active. This change can replace a field played earlier that turn. It neither spends nor restores your manual field play.</dd>
+          <dt>The Last Watch</dt><dd>On five turns, play at least one card and spend at least 4 XP. The current Owner receives a 2/2 Spirit, Light of the Last Watch, if there’s room.</dd>
+          <dt>What Knocks Below</dt><dd>Spend at least 20 XP across at least five turns with XP spent. The current Invader receives a 3/2 Monster, Gnawer of the Pilings, if there’s room.</dd>
+        </dl>
+        <h3>Resolve the reward</h3>
+        <p>Complete the action first, including any Study choice. A Light in Every Window checks at turn end. If the duel continues, completing any quest frees your quest slot and awards <strong>one pip</strong> up to 20. XP waits for your next refill.</p>
+        <p>Check roles at the moment of the reward. Your opponent can receive the summon. On neutral ground or with the receiving row full, the summon is lost. The pip still applies, including when weather blocks Flood.</p>
+        <div class="example">
+          <h3>Counting two conditions</h3>
+          <p>You play three cards on one turn and three on the next. Walk the Five Roads has its six cards but only two qualifying turns. Play another card on a third turn to finish. Using a power alone won’t do it.</p>
+        </div>
+      </section>
+
+      <section id="end" aria-labelledby="h-end">
+        <p class="eyebrow">Chapter 14</p>
+        <h2 id="h-end">Ending the duel</h2>
+        <p>At a defeat check, a Champion at zero health or below loses. Resolve the associated automatic reactions first. If both Champions fall in the same check, the <strong>active player wins</strong>. Either player may concede during a live duel, including during setup. Conceding gives the opponent the win.</p>
+        <h3>End-of-turn order</h3>
+        <ol>
+          <li>Check Poison. With at least three creatures on your row, take 1 direct damage if Poison is active. Check defeat before proceeding.</li>
+          <li>Apply Burn to your creatures. Remove the dead together, resolve Afterlife and other reactions, then check defeat. These effects can make you draw.</li>
+          <li>Clear unused temporary weapon boosts and expiring confinement on your side.</li>
+          <li>Check end-of-turn quest progress and rewards. Reset this turn’s quest spending and play counts for an unfinished quest.</li>
+          <li>Count the completed turn. If this is the 100th individual turn across both players and the duel is still live, the result is a draw. Stop before charging debt.</li>
+          <li>After both opening turns, fill empty world quest offers. Check the outgoing player’s deck. If empty, charge debt equal to that player’s remaining XP.</li>
+          <li>If both Champions survive, the opponent begins the next turn.</li>
+        </ol>
+        <h3>Empty-deck debt</h3>
+        <p>Having no cards to draw doesn’t end the duel. If play continues after the turn limit check and your deck is empty at turn end, you lose 1 health per unspent XP. Armor and guard relics cannot reduce this. Spend down to zero and you owe nothing. Cards still in hand don’t protect you from debt.</p>
+        <div class="example">
+          <h3>The last card</h3>
+          <p>You end with 4 health, 3 XP, three creatures and one card in your deck. Poison costs 1 health. Burn kills an ally. Its Afterlife draws your final card. You now have an empty deck and owe 3 health, enough to lose. Spending 2 XP beforehand would leave you at 2 health, assuming no other changes.</p>
+        </div>
+        <p>On turn 100, even a player with no deck and 9 unspent XP reaches a draw if both Champions survive Poison, Burn and any other reactions. Debt never resolves on that turn.</p>
+      </section>
+
+      <section id="reference" aria-labelledby="h-reference">
+        <p class="eyebrow">Chapter 15</p>
+        <h2 id="h-reference">Quick reference</h2>
+        <p>Use this page at the table or keep it beside your duel. Each linked term leads to its full ruling.</p>
+        <table>
+          <thead><tr><th>Checkpoint</th><th>Remember</th></tr></thead>
+          <tbody>
+            <tr><th><a href="#decks">Deck</a></th><td>30 cards. Two copies each, one per Legendary. Up to three allies in total.</td></tr>
+            <tr><th><a href="#opening">Opening</a></th><td>30 health. Choose one power. Draw three. First player gets 3 swaps and 1 Reserve, second gets 4 and 3.</td></tr>
+            <tr><th><a href="#xp">Pips → XP</a></th><td>Levels 1 through 9 unlock at 1, 2, 3, 4, 6, 8, 11, 15 and 20 pips. Nine cards maximum in hand.</td></tr>
+            <tr><th><a href="#turn">Once per turn</a></th><td>One power for 2 XP. One Reserve charge for +1 XP while below 9 XP. Claim or abandon one quest. One field play when permitted.</td></tr>
+            <tr><th><a href="#equipment">Capacity</a></th><td>Two weapons, one armor piece, three shared relic or charm slots, four creatures.</td></tr>
+            <tr><th><a href="#combat">Attacks</a></th><td>Once per ready creature. One weapon attack total, two with Overheat. Frontline first. Blitz can immediately hit creatures, Godblitz any legal target.</td></tr>
+            <tr><th><a href="#damage">Defenses</a></th><td>Champion armor and guard combine. Creatures check Ward for non-attacks, then armor, then Protected for remaining damage.</td></tr>
+            <tr><th><a href="#fields">Field</a></th><td>NPCs anywhere. Spirits with Owner. Monsters with Invader. Flood discounts the first NPC. Frost reduces creature attack damage to Champions by 1. Poison punishes rows of three or more.</td></tr>
+            <tr><th><a href="#day">Day</a></th><td>Morning, afternoon, evening, night. One turn per player in each period. Morning weather chance 1 in 12. Clears at evening.</td></tr>
+            <tr><th><a href="#valor">Valor</a></th><td>Earn 1, then 2, then 3 per qualifying event as your turns advance. Spend 3 to claim a quest. Completion grants a pip.</td></tr>
+            <tr><th><a href="#end">Turn end</a></th><td>Poison, Burn, weapon cleanup, quests, turn limit, offer refill, empty-deck debt. Turn 100 draws before debt.</td></tr>
+          </tbody>
+        </table>
+        <h3>Special choices</h3>
+        <p><strong>Adaptation</strong> offers +1 strength or +1 current and maximum health. <strong>Awakening</strong> requires a free space before play. Decline, pay 3 health and stay alive, or sacrifice another ally. If you paid health or sacrificed an ally and the creature survives, it transforms in place at the start of your next turn, after weather. Neutral gives a 4/4 NPC, Owner a 5/5 Spirit and Invader a 5/5 Monster. The new form replaces old stats, damage, keywords and Burn.</p>
+      </section>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <a class="brand" href="./"><img src="assets/brand-winged-raven.svg" alt="" width="58" height="46">Aftersouls</a>
+    <span>Whitegate · Alpha edition</span>
+    <a class="top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
